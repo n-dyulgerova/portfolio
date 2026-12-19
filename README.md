@@ -52,7 +52,7 @@ You can find more information about the dataset [here](https://www.kaggle.com/da
 
 **Demand Forecasting & Forecast Accuracy Dashboard**
 
-**Preview:** [Demand Forecasting Analysis](https://github.com/n-dyulgerova/demand_forecasting_forecast_accuracy/blob/5ee21e84c1bc37b0b04f872a38b9d85c13336b70/README.md)<br/>  **Excel Analysis:** [Demand Forecasting Analysis](#)  
+**Preview:** [Demand Forecasting Analysis](https://github.com/n-dyulgerova/demand_forecasting_forecast_accuracy/blob/5ee21e84c1bc37b0b04f872a38b9d85c13336b70/README.md)<br/>  **Excel Analysis:** [Download the Excel File](https://github.com/n-dyulgerova/demand_forecasting_forecast_accuracy/blob/5ee21e84c1bc37b0b04f872a38b9d85c13336b70/Walmart_Demand_Forecasting_Portfolio.xlsx)  
 **Power BI Dashboard:** [Dashboard](#)
 **Description:** This project focuses on demand forecasting and forecast accuracy analysis using the Walmart M5 dataset. The analysis covers 36 products from three categories (FOODS, HOBBIES and HOUSEHOLD) at the CA_1 store. Historical daily sales data was transformed into monthly demand and used to compare different forecasting methods, identify demand patterns and evaluate forecast performance. The project aims to understand how accurately demand is predicted, where the largest forecast errors occur and which products require further investigation.
 **Skills:** data cleaning, data transformation, demand forecasting, time-series analysis, forecast accuracy evaluation, demand pattern classification, data visualization.
