@@ -37,7 +37,7 @@ You can find more information about the dataset [here](https://www.kaggle.com/da
 **Results**: Transformed raw sales data into a clear inventory decision framework answering - what to stock, where to stock and when to stock it.<br/>
 
 **Olist Sales & Performance Analysis**<br/>
-**Preview**:[Dashboard Preview (PDF)](https://github.com/n-dyulgerova/Olist-Performance-Analysis/blob/main/Olist_Analysis_Dashboard_Overview.pdf)<br/>
+**Preview**:[Olist Sales & Performance Analysis](https://github.com/n-dyulgerova/olist_performance_analysis/blob/18ba02ae51572129e055587feb62d42141958891/README.md)<br/>
 **Overview**:[Olist-Performance-Analysis](https://github.com/n-dyulgerova/Olist-Performance-Analysis)<br/>
 **Excel Dashboard**:[Download the Excel Dashboard](https://github.com/n-dyulgerova/Olist-Performance-Analysis/raw/refs/heads/main/Olist_Performance_Analysis.xlsx)<br/>
 **Dashboard Demo**:[Download Dashboard Demo Video](https://github.com/n-dyulgerova/Olist-Performance-Analysis/raw/refs/heads/main/Olist_Analysis_Overview.mp4)<br/> 
