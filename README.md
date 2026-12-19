@@ -19,7 +19,7 @@ In this section I will list data analytics projects briefly describing the techn
 **Customer Satisfaction Analysis**<br/>
 **Preview**: [Customer Satisfaction Olist Store](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/README.md)<br/>
 **Code**: [Customer Satisfaction Olist Store](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/Technical_Submission_Final.ipynb)<br/>
-**Power BI Dashboard**: [Dashboard](https://github.com/NellyDyulgerova/Power-BI-Dashboard/blob/eab8e47b89fdabc567575c76dd2a73e89e70ff22/Olist%20Dashboard_3.pdf)<br/>
+**Power BI Dashboard**: [Dashboard](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/images/powerbi_dashboard2.png)<br/>
 **Description**: This project is based on a Brazilian eCommerce public dataset made at Olist Store. Olist is essentially an aggregating platform - it offers suppliers or sellers the possibility to sell their products at their website and connects them to potential buyers. The dataset has information of 100k orders from 2016 to 2018 made at multiple marketplaces in Brazil. This was my final team-based course assignment.<br/>
 You can find more information about the dataset [here](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).<br/>
 **Skills**: data cleaning, data analysis, descriptive statistics, predictive statistics, regression analysis, machine learning, data visualization.<br/>
