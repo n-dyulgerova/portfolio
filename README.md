@@ -17,6 +17,7 @@ My CV in [pdf](https://github.com/n-dyulgerova/CV/blob/main/NELLY_DYULGEROVA_Res
 In this section I will list data analytics projects briefly describing the technology stack used to solve cases.
 
 **Customer Satisfaction Analysis**<br/>
+**Preview**: [Customer Satisfaction Olist Store](README.md)<br/>
 **Code**: [Customer Satisfaction Olist Store](https://github.com/NellyDyulgerova/Customer-Satisfaction-Olist/blob/1199cc164030ea30c36b6a29429c47fba1514c38/Technical_Submission_Final.ipynb)<br/>
 **Power BI Dashboard**: [Dashboard](https://github.com/NellyDyulgerova/Power-BI-Dashboard/blob/eab8e47b89fdabc567575c76dd2a73e89e70ff22/Olist%20Dashboard_3.pdf)<br/>
 **Description**: This project is based on a Brazilian eCommerce public dataset made at Olist Store. Olist is essentially an aggregating platform - it offers suppliers or sellers the possibility to sell their products at their website and connects them to potential buyers. The dataset has information of 100k orders from 2016 to 2018 made at multiple marketplaces in Brazil. This was my final team-based course assignment.<br/>
