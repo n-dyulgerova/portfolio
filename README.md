@@ -17,6 +17,7 @@ My CV in [pdf](https://github.com/n-dyulgerova/CV/blob/main/NELLY_DYULGEROVA_Res
 In this section I will list data analytics projects briefly describing the technology stack used to solve cases.
 
 **Customer Satisfaction Analysis**<br/>
+
 **Preview**: [Customer Satisfaction Olist Store](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/README.md)<br/>
 **Code**: [Customer Satisfaction Olist Store](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/Technical_Submission_Final.ipynb)<br/>
 **Power BI Dashboard**: [Dashboard](https://github.com/n-dyulgerova/customer_satisfaction_olist/blob/b4d24f5b7536e2a8f616f194469732e447b5693d/images/powerbi_dashboard2.png)<br/>
@@ -27,6 +28,7 @@ You can find more information about the dataset [here](https://www.kaggle.com/da
 **Results**: Identification of the key drivers of customer satisfaction, data-based business recommendations.<br/>
 
 **Customer Shopping Trends Analysis**<br/>
+
 **Preview**: [Customer Shopping Trends](https://github.com/n-dyulgerova/customer_shopping_trends/blob/5080f56d0f27ca8e0c7ec6a5eeb2329bd9e49bf3/README.md)<br/>
 **SQL Analysis**:[Customer Shopping Trends SQL Analysis](https://github.com/n-dyulgerova/customer_shopping_trends/blob/5080f56d0f27ca8e0c7ec6a5eeb2329bd9e49bf3/customer_shopping_trends.sql)<br/>
 **Power BI Report**: [Power BI Report](https://github.com/n-dyulgerova/customer_shopping_trends/blob/5080f56d0f27ca8e0c7ec6a5eeb2329bd9e49bf3/Power%20BI%20Report%20Customer%20Shopping%20Trends.pdf)<br/>
@@ -37,6 +39,7 @@ You can find more information about the dataset [here](https://www.kaggle.com/da
 **Results**: Transformed raw sales data into a clear inventory decision framework answering - what to stock, where to stock and when to stock it.<br/>
 
 **Olist Sales & Performance Analysis**<br/>
+
 **Preview**:[Olist Performance Analysis](https://github.com/n-dyulgerova/olist_performance_analysis/blob/18ba02ae51572129e055587feb62d42141958891/README.md)<br/>
 **Power BI Report**:[Olist Performance Analysis](https://github.com/n-dyulgerova/olist_performance_analysis/blob/18ba02ae51572129e055587feb62d42141958891/Olist_Analysis_Dashboard_Overview.pdf)<br/>
 **Excel Dashboard**:[Download the Excel Dashboard](https://github.com/n-dyulgerova/olist_performance_analysis/blob/18ba02ae51572129e055587feb62d42141958891/Olist_Performance_Analysis.xlsx)<br/>
@@ -45,6 +48,18 @@ You can find more information about the dataset [here](https://www.kaggle.com/da
 **Skills**: data cleaning, data transformation, data modeling, DAX, KPI development, sales analysis, performance analysis, trend analysis, customer satisfaction analysis, data visualization.<br/>
 **Technology**: Excel, Power Query, Power Pivot, DAX<br/>
 **Results**: Created an interactive dashboard that transforms transactional eCommerce data into actionable business insights, highlighting high-performing sellers and categories, revenue concentration by state, delivery performance, and potential relationships between delivery time and customer satisfaction.
+
+
+**Demand Forecasting & Forecast Accuracy Dashboard**
+
+**Preview:** [Dashboard Preview](#)  
+**Code:** [Project Files](#)  
+**Power BI Dashboard:** [Dashboard](#)
+**Description:** This project focuses on demand forecasting and forecast accuracy analysis using the Walmart M5 dataset. The analysis covers 36 products from three categories (FOODS, HOBBIES and HOUSEHOLD) at the CA_1 store. Historical daily sales data was transformed into monthly demand and used to compare different forecasting methods, identify demand patterns and evaluate forecast performance. The project aims to understand how accurately demand is predicted, where the largest forecast errors occur and which products require further investigation.
+**Skills:** data cleaning, data transformation, demand forecasting, time-series analysis, forecast accuracy evaluation, demand pattern classification, data visualization.
+**Technology:** Excel, Power Query, Power Pivot, Power BI, DAX.
+**Results:** Comparison of Naïve, Moving Average, Exponential Smoothing, Croston and SBA forecasting methods using WAPE, MAE, RMSE and forecast bias. Classification of products into Smooth, Erratic, Intermittent and Lumpy demand patterns, helping identify forecasting challenges and support planner decisions.
+
 
 ### Certificates 
 
