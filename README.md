@@ -1,7 +1,13 @@
-# Nelly Dyulgerova - Data Analyst Portfolio
+# Nelly Dyulgerova – Data Analytics & Supply Chain Planning Portfolio
 
 ### About 
-Hi, I'm Nelly! I have an analytical background in the aviation industry. After more than 5 years in the MRO industry I have developed a strong foundation in supply chain planning, inventory optimization, and operational efficiency. I recently decided to upgrade my skills and completed a Data Analyst Course. I learned the latest analytics tools and techniques, how to work with SQL, Python language and Power BI. My goal is to combine my domain expertise in supply chain management with data analytics to drive smarter, data-driven decision-making and business optimization.
+Hi, I'm Nelly! I have a background in material and demand planning, with experience in procurement and financial analysis. Working in supply chain has given me a good understanding of how businesses operate, how important accurate planning is, and how the right data can make a real difference in everyday decisions.<br/>
+
+Over time, I became more interested in the analytical side of my work, which led me to explore data analytics and complete a Data Analyst Certificate at Telerik Academy. Along the way, I gained hands-on experience with SQL, Python, Excel, and Power BI.<br/>
+
+I'm especially interested in bringing these two areas together: supply chain planning and data analytics. I enjoy working with data, finding patterns, exploring business questions, and turning numbers into insights that can help improve forecasting, inventory management, and planning decisions.<br/>
+
+This portfolio is a collection of projects I've worked on while developing my analytical skills and exploring how data can be used to solve real business and supply chain problems.<br/>
 
 My CV in [pdf](https://github.com/n-dyulgerova/CV/blob/main/NELLY_DYULGEROVA_Resume.pdf)
 
